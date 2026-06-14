@@ -1,0 +1,10 @@
+# Smart Waste Management - Python Dependencies
+# Run: pip install -r requirements.txt
+
+# For communication with the physical ESP32 via USB Serial
+pyserial>=3.5
+
+# For local data analytics and report generation (optional but recommended for students)
+pandas>=1.5.0
+matplotlib>=3.6.0
+jinja2>=3.1.0
